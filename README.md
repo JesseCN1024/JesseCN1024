@@ -1,6 +1,6 @@
 # Khoa Nguyen (Daniel)
 
-**Full Stack Developer (.NET, React, AWS)** at **FPT Software** (Cox Automotive Program - C99)·
+**Full Stack Developer (.NET, React, AWS)** at **FPT Software** (Cox Automotive Program) · **Information Systems Valedictorian** (UIT – VNUHCM, CGPA 8.88/10.0)
 
 Building scalable full-stack web applications, high-throughput serverless pipelines, and AI-assisted developer workflows. Focused on **data-intensive systems, cloud architecture, and applied AI engineering**.
 
@@ -22,19 +22,25 @@ Production engineering work on the **Cox Automotive (CMS – Advertising & Marke
 
 ## Featured Open-Source Projects
 
-### [elearning-platform-dotnet](https://github.com/JesseCN1024/elearning-platform-dotnet)
-*Full-stack learning management platform built with .NET 9 Clean Architecture (`ASP.NET Core Web API` + `ASP.NET Core MVC`).*
-- **Architecture & Scope:** 4-layer Clean Architecture (`Domain`, `Application`, `Infrastructure`, `WebAPI`) exposing **17 REST API controllers** and **75 HTTP endpoint actions**, paired with a **16-controller** MVC web app (learner portal + admin dashboard).
-- **Quality & Performance:** **740 passing unit tests** (**89.2% line coverage**, 80.6% branch coverage) using xUnit, Moq, and FluentAssertions; hybrid L1/L2 caching via **FusionCache + Redis**, **JWT + Refresh Tokens**, **FluentValidation**, **Serilog**, **Cloudinary**, and **Docker Compose**.
+<a href="https://github.com/JesseCN1024/elearning-platform-dotnet">
+  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=JesseCN1024&repo=elearning-platform-dotnet&theme=dark" />
+</a>
 
-### [DeepRead](https://github.com/JesseCN1024/DeepRead)
-*Cross-platform AI reading companion turning dense books into an interactive 4-level progressive reading path.*
-- **AI Pipeline:** Powered by **Google Gemini (`gemini-2.0-flash`)** with structured JSON prompting, retry/backoff handling, and typed error classification for personalized recommendations, lazy-loaded **TOC → Parts → Chapters → Key Points → Markdown Deep-Dives**, and a bounded 10-message contextual book chat.
-- **Mobile Engineering:** Built with **React Native (Expo Router)**, **TypeScript**, **Redux Toolkit / RTK Query** (Open Library paginated cache merging), **NativeWind**, reading streak tracking, BYOK `AsyncStorage` key management, and **English / Vietnamese** localization (`i18next`).
+<a href="https://github.com/JesseCN1024/DeepRead">
+  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=JesseCN1024&repo=DeepRead&theme=cobalt" />
+</a>
 
-### Earlier Projects
-- **[DeploymentBookingSystemV3](https://github.com/JesseCN1024/DeploymentBookingSystemV3)** — Full-stack booking and deployment management web application.
-- **[MiniMarket3](https://github.com/Team-DVGs/MiniMarket3)** — Retail and mini-market management system built in a student engineering team.
+<a href="https://github.com/Team-DVGs/MiniMarket3">
+  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=Team-DVGs&repo=MiniMarket3&theme=radical" />
+</a>
+
+<a href="https://github.com/JesseCN1024/DeploymentBookingSystemV3">
+  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=JesseCN1024&repo=DeploymentBookingSystemV3&theme=gruvbox" />
+</a>
+
+<a href="https://github.com/NT118-MiniMarketProject/MiniMarket_FE">
+  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=NT118-MiniMarketProject&repo=MiniMarket_FE&theme=dracula" />
+</a>
 
 ---
 
