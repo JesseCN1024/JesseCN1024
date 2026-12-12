@@ -1,6 +1,6 @@
 # Khoa Nguyen (Daniel)
 
-**Full Stack Developer (.NET, React, AWS)** at **FPT Software** (Cox Automotive Program) · **Information Systems Valedictorian** (UIT – VNUHCM, CGPA 8.88/10.0)
+**Full Stack Developer (.NET, React, AWS)** at **FPT Software** (Cox Automotive Program)· 
 
 Building scalable full-stack web applications, high-throughput serverless pipelines, and AI-assisted developer workflows. Focused on **data-intensive systems, cloud architecture, and applied AI engineering**.
 
@@ -11,7 +11,7 @@ Building scalable full-stack web applications, high-throughput serverless pipeli
 
 ## Enterprise Engineering Highlights *(Private Repositories)*
 
-Production engineering work on the **Cox Automotive (CMS – Advertising & Marketing)** program at **FPT Software**:
+Production engineering work on the **Cox Automotive (C99 - CMS – Advertising & Marketing)** program at **FPT Software**:
 
 - **Serverless Event Ingestion:** Designed a core FullPath-to-Cox **AWS Lambda** event-ingestion pipeline processing up to **39.6M records/month**.
 - **Backend Optimization & Observability:** Engineered dealer-grouped SMS batching (chunks of up to 50 IDs), cutting outbound retrieval calls by **26.8%+** across 1.4M weekly records (**~57%** during peak 30-minute bursts); instrumented **OpenTelemetry**, **New Relic**, and **Pendo** telemetry handling **12,000 records/minute** peak loads.
