@@ -1,142 +1,72 @@
-### WELCOME TO MY GITHUB 👋👋👋
-My name is Khoa Nguyen. I am a full-stack developer graduating from the University of Information Technology (UIT). I am passionate about web development and enhancing user experiences, with a strong focus on both frontend and backend development as my future career path.
+# Khoa Nguyen (Daniel)
 
-My proficiency in frontend technologies includes HTML, CSS, JavaScript, and TypeScript, with extensive hands-on experience in frameworks like ReactJS and React Native, and related technologies such as Redux, Redux Toolkit, Tailwind CSS, and CSS preprocessors (SASS). On the backend side, I have a solid foundation in .NET, C#, ASP.NET Core, and Entity Framework. I am also skilled in designing REST APIs, version control with Git, containerization with Docker, and working with databases like PostgreSQL.
+**Full Stack Developer (.NET, React, AWS)** at **FPT Software** (Cox Automotive Program - C99)·
 
-I have a strong command of English, demonstrated by my TOEIC score of 880 in reading and listening, which reflects my ability to understand complex texts and conversations. Additionally, I possess excellent speaking and writing skills, enabling me to communicate effectively and articulately in both professional and casual settings.
+Building scalable full-stack web applications, high-throughput serverless pipelines, and AI-assisted developer workflows. Focused on **data-intensive systems, cloud architecture, and applied AI engineering**.
 
-<p align="center">
-  <a href="https://portfolio-daniel-khoa.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-FF5722?style=for-the-badge&logo=web&logoColor=white" alt="Portfolio Button">
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khoa-nguyen-ly/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:daniel.ld.nguyen@gmail.com)
 
-## 📫 Reach me via
-<!-- [![Linkedin](https://i.stack.imgur.com/gVE0j.png) LinkedIn](https://www.linkedin.com/in/khoa-nguyen-ly/) 
-[![GitHub](https://i.stack.imgur.com/tskMh.png) GitHub](https://github.com/JesseCN1024/)  -->
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/khoa.nguyenld.1024/)  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khoa-nguyen-ly/) [![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JesseCN1024) 
+---
 
-##  💻 Tech Stack
-### Frontend
+## Enterprise Engineering Highlights *(Private Repositories)*
 
-![Javascript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) 
-![REACT](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![ReactNative](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+Production engineering work on the **Cox Automotive (CMS – Advertising & Marketing)** program at **FPT Software**:
 
-### Backend
+- **Serverless Event Ingestion:** Designed a core FullPath-to-Cox **AWS Lambda** event-ingestion pipeline processing up to **39.6M records/month**.
+- **Backend Optimization & Observability:** Engineered dealer-grouped SMS batching (chunks of up to 50 IDs), cutting outbound retrieval calls by **26.8%+** across 1.4M weekly records (**~57%** during peak 30-minute bursts); instrumented **OpenTelemetry**, **New Relic**, and **Pendo** telemetry handling **12,000 records/minute** peak loads.
+- **Web Architecture & Refactoring:** Architected .NET backend endpoints and React UI features for VinSolutions vehicle/lease search (delivered for NADA 2026) and led a core refactoring initiative removing **~2,900 net lines** of redundant code.
+- **AI-Assisted Engineering:** Introduced shared team AI workflows for spec-driven development, log triage, and automated PR reviews.
 
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Entity Framework](https://img.shields.io/badge/Entity_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-0078D4?style=for-the-badge&logo=rest&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+---
 
+## Featured Open-Source Projects
 
-<!-- ![MaterialUI](https://img.shields.io/badge/Material--UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white) -->
-<!-- ![Nodejs](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge) -->
+### [elearning-platform-dotnet](https://github.com/JesseCN1024/elearning-platform-dotnet)
+*Full-stack learning management platform built with .NET 9 Clean Architecture (`ASP.NET Core Web API` + `ASP.NET Core MVC`).*
+- **Architecture & Scope:** 4-layer Clean Architecture (`Domain`, `Application`, `Infrastructure`, `WebAPI`) exposing **17 REST API controllers** and **75 HTTP endpoint actions**, paired with a **16-controller** MVC web app (learner portal + admin dashboard).
+- **Quality & Performance:** **740 passing unit tests** (**89.2% line coverage**, 80.6% branch coverage) using xUnit, Moq, and FluentAssertions; hybrid L1/L2 caching via **FusionCache + Redis**, **JWT + Refresh Tokens**, **FluentValidation**, **Serilog**, **Cloudinary**, and **Docker Compose**.
 
-<!-- ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white) -->
-<!-- ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) -->
+### [DeepRead](https://github.com/JesseCN1024/DeepRead)
+*Cross-platform AI reading companion turning dense books into an interactive 4-level progressive reading path.*
+- **AI Pipeline:** Powered by **Google Gemini (`gemini-2.0-flash`)** with structured JSON prompting, retry/backoff handling, and typed error classification for personalized recommendations, lazy-loaded **TOC → Parts → Chapters → Key Points → Markdown Deep-Dives**, and a bounded 10-message contextual book chat.
+- **Mobile Engineering:** Built with **React Native (Expo Router)**, **TypeScript**, **Redux Toolkit / RTK Query** (Open Library paginated cache merging), **NativeWind**, reading streak tracking, BYOK `AsyncStorage` key management, and **English / Vietnamese** localization (`i18next`).
 
-<!-- ![Mongo](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white) -->
+### Earlier Projects
+- **[DeploymentBookingSystemV3](https://github.com/JesseCN1024/DeploymentBookingSystemV3)** — Full-stack booking and deployment management web application.
+- **[MiniMarket3](https://github.com/Team-DVGs/MiniMarket3)** — Retail and mini-market management system built in a student engineering team.
 
+---
 
+## Tech Stack
 
-## My Projects
+**Backend & Languages**  
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET_9-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-<a href="https://github.com/JesseCN1024/DeploymentBookingSystemV3">
-  <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=JesseCN1024&repo=DeploymentBookingSystemV3&theme=dark" />
-</a>    
+**Frontend & Mobile**  
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-<a href="https://github.com/Team-DVGs/MiniMarket3">
-  <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=Team-DVGs&repo=MiniMarket3&theme=cobalt" />
-</a>
+**Cloud, Data & Observability**  
+![AWS](https://img.shields.io/badge/AWS-CDK_|_Lambda_|_SQS/SNS_|_DynamoDB-232F3E?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white)
+![New Relic](https://img.shields.io/badge/New_Relic-008C99?style=flat-square&logo=newrelic&logoColor=white)
 
+---
 
-<a href="https://github.com/NT118-MiniMarketProject/MiniMarket_FE">
-  <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=JesseCN1024&repo=BachHoaXanh-App&theme=radical" />
-</a>   
-  
+## Certifications
 
-
-<a href="https://github.com/JesseCN1024/DeploymentBookingSystem">
-  <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=JesseCN1024&repo=DeploymentBookingSystem&theme=gruvbox" />
-</a>    
-
-<a href="https://github.com/JesseCN1024/VanLife">
-  <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=JesseCN1024&repo=VanLife&theme=dracula" />
-</a>
-
-
-<a href="https://github.com/JesseCN1024/Tenzies">
-  <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=JesseCN1024&repo=Tenzies&theme=highcontrast" />
-</a>
-
-<a href="https://github.com/JesseCN1024/EcommerceShop">
-  <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=JesseCN1024&repo=EcommerceShop&theme=cobalt" />
-</a>    
-
-<a href="https://github.com/JesseCN1024/Movie-Fighting">
-  <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=JesseCN1024&repo=Movie-Fighting&theme=radical" />
-</a>    
-
-<a href="https://github.com/JesseCN1024/TechPage">
-  <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=JesseCN1024&repo=TechPage&theme=merko" />
-</a>
-
-<a href="https://github.com/JesseCN1024/Ezzy-Maze">
-  <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=JesseCN1024&repo=Ezzy-Maze&theme=gruvbox" />
-</a>    
-
-<a href="https://github.com/JesseCN1024/Timer">
-  <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=JesseCN1024&repo=Timer&theme=dark" />
-</a>
-  
-
-
-
-<!-- <a href="https://github.com/uvipen/Very-deep-cnn-pytorch/">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=uvipen&repo=Very-deep-cnn-pytorch&theme=highcontrast" />
-</a>    
-<a href="https://github.com/uvipen/Very-deep-cnn-tensorflow/">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=uvipen&repo=Very-deep-cnn-tensorflow&theme=dracula" />
-</a> -->
-
-
-<!--
-**JesseCN1024/JesseCN1024** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **GitHub Copilot Certification** (`GH-300`)
+- **Microsoft Certified: AI Business Professional** (`AB-730`)
+- **Microsoft Certified: AI Transformation Leader** (`AB-731`)
